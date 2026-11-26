@@ -73,8 +73,8 @@ class listener implements EventSubscriberInterface
 	{
 		$lang_set_ext = $event['lang_set_ext'];
 		$lang_set_ext[] = [
-			'ext_name' => 'vinny/sidebarblock_skeleton',
-			'lang_set' => 'sidebarblock_skeleton',
+			'ext_name' => 'queeek/sidebarblocks',
+			'lang_set' => 'sidebarblocks',
 		];
 		$event['lang_set_ext'] = $lang_set_ext;
 	}
@@ -104,9 +104,20 @@ class listener implements EventSubscriberInterface
 			}
 			else
 			{
-				$block_data['TEMPLATE_FILE'] = '@vinny_sidebarblock_skeleton/birthdays.html';
+				$block_data['TEMPLATE_FILE'] = '@queeek_sidebarblocks/birthdays.html';
 			}
 		}
+        if ($row['block_name'] === 'SIDEBAR_SKELETON_ONLINE')
+        {
+            if (!$this->render_online())
+            {
+                $block_data['S_DISPLAY'] = false;
+            }
+            else
+            {
+                $block_data['TEMPLATE_FILE'] = '@queeek_sidebarblocks/online.html';
+            }
+        }
 
 		$event['block_data'] = $block_data;
 	}
@@ -197,4 +208,21 @@ class listener implements EventSubscriberInterface
 
 		return true;
 	}
+	/**
+	 * Render users who are online.
+	 *
+	 * @return bool False when phpBB birthday display is disabled for the user
+	 */
+    protected function render_online()
+    {
+        global $config, $auth, $template;
+
+        if (!$config['load_online'] || !$config['load_online_time'] || !$auth->acl_get('u_viewonline'))
+        {
+            return false;
+        }
+
+        return true;
+    }
+
 }

@@ -19,9 +19,11 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, [
 	// Extension dependency message displayed by ext.php before activation.
-	'SIDEBARBLOCK_SKELETON_REQUIRES_SIDEBAR'	=> 'Sidebar Block Skeleton requires Sidebar Manager to be installed and enabled before activation.',
+	'SIDEBARBLOCKS_REQUIRES_SIDEBAR'	=> 'Sidebar Block requires Sidebar Manager to be installed and enabled before activation.',
 
 	// Demonstration block labels. Additional dynamic blocks should follow this key pattern.
-	'SIDEBAR_SKELETON_BIRTHDAYS'			=> 'Birthdays',
-	'SIDEBAR_SKELETON_BIRTHDAYS_EMPTY'		=> 'No birthdays today.',
+	'SIDEBAR_SKELETON_BIRTHDAYS'       => 'Geburtstage',
+    'SIDEBAR_SKELETON_BIRTHDAYS_EMPTY' => 'Heute hat kein Mitglied Geburtstag.',
+    'SIDEBAR_SKELETON_ONLINE'          => 'Wer ist online?',
+
 ]);

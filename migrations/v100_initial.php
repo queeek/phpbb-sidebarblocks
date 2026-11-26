@@ -151,7 +151,13 @@ class v100_initial extends \phpbb\db\migration\migration
 				'block_order'		=> 150,
 				'block_enabled'		=> 1,
 				'block_is_system'	=> 1,
-			],
+			],[
+              	'block_name'    => 'SIDEBAR_SKELETON_ONLINE',
+              	'block_type'    => 'system',
+              	'sidebar_side'  => 'left',
+              	'block_order'   => 99,
+              	'block_enabled' => 1,
+              ],
 		];
 	}
 }

@@ -1,13 +1,13 @@
 <?php
 /**
  *
- * @package phpBB Extension - vinny/sidebarblock_skeleton
+ * @package phpBB Extension - queeek/sidebarblocks
  * @copyright (c) Vinny
  * @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
  *
  */
 
-namespace vinny\sidebarblock_skeleton\migrations;
+namespace queeek\sidebarblocks\migrations;
 
 class v100_initial extends \phpbb\db\migration\migration
 {
@@ -152,6 +152,14 @@ class v100_initial extends \phpbb\db\migration\migration
 				'block_enabled'		=> 1,
 				'block_is_system'	=> 1,
 			],
+			'SIDEBAR_SKELETON_ONLINE' => [
+				'block_name'		=> 'SIDEBAR_SKELETON_ONLINE',
+				'block_content'		=> '',
+				'sidebar_side'		=> 'left',
+				'block_order'		=> 99,
+				'block_enabled'		=> 1,
+				'block_is_system'	=> 1,
+              ],
 		];
 	}
 }

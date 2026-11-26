@@ -13,6 +13,14 @@
  * class exists so custom birthday styling can be added later without changing
  * the parent extension or affecting other sidebar blocks.
  */
-.vinny-sidebarblock-skeleton-birthdays {
+.queeek-sidebarblocks-birthdays {
 	margin-bottom: 0;
+}
+/*
+hide original blocks
+ */
+#page-body > .stat-block.online-list,
+#page-body > .stat-block.birthday-list,
+#page-body > .stat-block.statistics {
+    display: none !important;
 }

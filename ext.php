@@ -7,7 +7,7 @@
  *
  */
 
-namespace vinny\sidebarblock_skeleton;
+namespace queeek\sidebarblocks;
 
 class ext extends \phpbb\extension\base
 {
@@ -28,7 +28,7 @@ class ext extends \phpbb\extension\base
 		}
 
 		$language = $this->container->get('language');
-		$language->add_lang('sidebarblock_skeleton', 'vinny/sidebarblock_skeleton');
+		$language->add_lang('sidebarblocks', 'queeek/sidebarblocks');
 
 		return $language->lang('SIDEBARBLOCK_SKELETON_REQUIRES_SIDEBAR');
 	}
@@ -87,6 +87,7 @@ class ext extends \phpbb\extension\base
 		$table_prefix = $this->container->getParameter('core.table_prefix');
 		$block_names = [
 			'SIDEBAR_SKELETON_BIRTHDAYS',
+			'SIDEBAR_SKELETON_ONLINE',
 		];
 
 		$sql = 'UPDATE ' . $table_prefix . 'vinny_sidebar_blocks

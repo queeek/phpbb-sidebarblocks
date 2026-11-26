@@ -1,24 +1,28 @@
 {
-	"name": "vinny/sidebarblock_skeleton",
+	"name": "queeek/sidebarblocks",
 	"type": "phpbb-extension",
-	"description": "Reusable dynamic block skeleton for Sidebar Manager.",
-	"homepage": "https://github.com/vinny/phpbb-sidebarblock-skeleton",
+	"description": "Dynamic sidebar block with Online status and Birthday block for Sidebar Manager.",
+	"homepage": "https://github.com/queeek/phpbb-sidebarblocks",
 	"version": "1.0.0",
-	"time": "2026-05-12",
+	"time": "2026-11-26",
 	"keywords": ["phpbb", "extension", "sidebar", "blocks"],
 	"license": "GPL-2.0-only",
 	"authors": [
 		{
 			"name": "Vinny",
 			"role": "Developer"
-		}
+		},
+        {
+          "name": "Ina",
+          "role": "Developer"
+        }
 	],
 	"require": {
 		"php": ">=7.2.0",
 		"phpbb/phpbb": ">=3.3.0"
 	},
 	"extra": {
-		"display-name": "Sidebar Block Skeleton",
+		"display-name": "Sidebar Block Online and Birthday",
 		"soft-require": {
 			"phpbb/phpbb": "^3.3.0"
 		}

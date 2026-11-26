@@ -1,6 +1,6 @@
 services:
-    vinny.sidebarblock_skeleton.listener:
-        class: vinny\sidebarblock_skeleton\event\listener
+    queeek.sidebarblocks.listener:
+        class: queeek\sidebarblocks\event\listener
         arguments:
             - '@template'
             - '@user'
